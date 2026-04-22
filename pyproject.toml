@@ -1,0 +1,38 @@
+[project]
+name = "csvhelper"
+version = "0.1.0"
+description = "Lightweight Python package to simplify CSV file management, creation and manipulation"
+authors = [
+    {name = "reseauxan"}
+]
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+]
+repository = "https://github.com/reseauxan/csvhelper"
+
+[tool.poetry]
+packages = [{include = "csvhelper", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.extras]
+pandas = ["pandas"]      # For DataFrame interop
+pydantic = ["pydantic"]  # For schema validation
+
+# Optional extras for extra power
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0"
+pytest-cov = "^5.0"
+black = "^24.0"
+ruff = "^0.3"
+mypy = "^1.10"
+pre-commit = "^3.0"
+
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+addopts = "--cov=src/csvhelper --cov-report=term-missing --cov-fail-under=90"
