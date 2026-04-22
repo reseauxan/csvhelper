@@ -1,4 +1,3 @@
-```markdown
 # csvhelper
 
 [![PyPI version](https://img.shields.io/pypi/v/csvhelper.svg)](https://pypi.org/project/csvhelper/)
